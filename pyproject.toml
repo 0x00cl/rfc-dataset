@@ -1,0 +1,16 @@
+[project]
+name = "rfc-dataset"
+version = "0.1.0"
+description = "RFC Dataset for Hister"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.20",
+]
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = ["ANN", "D", "COM812", "E501", "T201"]
